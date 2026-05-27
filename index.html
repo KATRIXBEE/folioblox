@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Premium SEO Metadata -->
+    <title>FolioBlox — Bold Creative Director & Brand Designer Portfolio</title>
+    <meta name="description" content="Explore FolioBlox, a dark-themed luxury editorial portfolio by a Creative Director. Specializing in Brand Strategy, Identity, and Packaging Design.">
+    <meta name="keywords" content="Creative Director, Brand Strategy, Packaging Design, FolioBlox, Brutalist Portfolio, Design Studio, Luxury Branding">
+    <meta name="author" content="FolioBlox">
+    
+    <!-- Open Graph (Social Sharing) -->
+    <meta property="og:title" content="FolioBlox — Bold Creative Director & Brand Designer Portfolio">
+    <meta property="og:description" content="Explore FolioBlox, a dark-themed luxury editorial portfolio by a Creative Director. Specializing in Brand Strategy, Identity, and Packaging Design.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero_bg.png">
+    
+    <!-- Google Fonts: Syne (Header Bold) & Inter (Body Clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Main Style Sheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor elements (Sleek brutalist micro-ring) -->
+    <div id="custom-cursor-dot" class="cursor-dot"></div>
+    <div id="custom-cursor-ring" class="cursor-ring"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="navbar-wrapper">
+        <div class="container navbar-container">
+            <a href="#home" class="logo" id="nav-logo">
+                Folio<span class="text-accent">Blox</span>
+            </a>
+            
+            <nav class="nav-links-wrapper" id="nav-links">
+                <a href="#home" class="nav-link active" id="link-home">Home</a>
+                <a href="#about" class="nav-link" id="link-about">About</a>
+                <a href="#projects" class="nav-link" id="link-projects">Projects</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="btn btn-primary" id="btn-cta-nav">
+                    Get in touch
+                    <span class="btn-icon">
+                        <i data-lucide="plus"></i>
+                    </span>
+                </button>
+                <button class="mobile-menu-toggle" id="btn-mobile-menu" aria-label="Toggle Navigation Menu">
+                    <span class="burger-bar"></span>
+                    <span class="burger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU DRAWER -->
+    <div class="mobile-menu-drawer" id="mobile-menu">
+        <div class="mobile-menu-links">
+            <a href="#home" class="mobile-nav-link" id="mob-link-home">Home</a>
+            <a href="#about" class="mobile-nav-link" id="mob-link-about">About</a>
+            <a href="#projects" class="mobile-nav-link" id="mob-link-projects">Projects</a>
+            <button class="btn btn-primary btn-full mt-2" id="mob-btn-cta">
+                Get in touch
+                <span class="btn-icon"><i data-lucide="plus"></i></span>
+            </button>
+        </div>
+    </div>
+
+    <main>
+        
+        <!-- SECTION 1: HERO -->
+        <section class="hero-section" id="home">
+            <!-- Full bleed background with model silhouette overlayed via CSS variables or gradient -->
+            <div class="hero-background-image" style="background-image: url('assets/hero_bg.png');"></div>
+            <div class="hero-gradient-overlay"></div>
+            
+            <div class="container hero-container">
+                <div class="hero-top-row">
+                    <!-- Left Hero Content -->
+                    <div class="hero-left-col reveal-on-scroll">
+                        <span class="label-pre-title" id="hero-pretitle">Hey, I'm a</span>
+                        <h1 class="hero-heading" id="hero-mainheading">Creative<br>Director</h1>
+                    </div>
+                    
+                    <!-- Right Hero Content -->
+                    <div class="hero-right-col reveal-on-scroll">
+                        <p class="hero-tagline" id="hero-tagline">Great design should feel invisible.</p>
+                        <p class="hero-description" id="hero-desc">
+                            Crafting premium identities and design systems for global brands. Balancing conceptual boldness with meticulous details, we shape experiences that stand the test of time and leave an impact.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Bottom Hero Columns -->
+                <div class="hero-bottom-strip reveal-on-scroll">
+                    <div class="service-column">
+                        <span class="service-number">#01</span>
+                        <h3 class="service-name">Brand Strategy</h3>
+                    </div>
+                    <div class="service-divider"></div>
+                    <div class="service-column">
+                        <span class="service-number">#02</span>
+                        <h3 class="service-name">Brand Identity Design</h3>
+                    </div>
+                    <div class="service-divider"></div>
+                    <div class="service-column">
+                        <span class="service-number">#03</span>
+                        <h3 class="service-name">Packaging Design</h3>
+                    </div>
+                    <div class="service-divider"></div>
+                    <div class="service-column">
+                        <span class="service-number">#04</span>
+                        <h3 class="service-name">Creative Direction</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: BRAND STRIP -->
+        <section class="brand-strip-section reveal-on-scroll">
+            <div class="container">
+                <div class="brand-strip-card">
+                    <div class="brand-strip-left">
+                        <span class="brand-strip-label" id="brand-strip-pretitle">Trusted by Brands I've Helped Shape</span>
+                    </div>
+                    <div class="brand-strip-right">
+                        <!-- Brand 1 -->
+                        <div class="brand-pill">
+                            <span class="brand-icon-wrapper">
+                                <svg class="brand-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <polygon points="12,2 2,22 22,22" />
+                                </svg>
+                            </span>
+                            <span class="brand-name">Supa Blox</span>
+                        </div>
+                        <div class="brand-divider"></div>
+                        <!-- Brand 2 -->
+                        <div class="brand-pill">
+                            <span class="brand-icon-wrapper">
+                                <svg class="brand-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                </svg>
+                            </span>
+                            <span class="brand-name">Hype Blox</span>
+                        </div>
+                        <div class="brand-divider"></div>
+                        <!-- Brand 3 -->
+                        <div class="brand-pill">
+                            <span class="brand-icon-wrapper">
+                                <svg class="brand-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <circle cx="12" cy="12" r="10" />
+                                </svg>
+                            </span>
+                            <span class="brand-name">Frame Blox</span>
+                        </div>
+                        <div class="brand-divider"></div>
+                        <!-- Brand 4 -->
+                        <div class="brand-pill">
+                            <span class="brand-icon-wrapper">
+                                <svg class="brand-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5" />
+                                </svg>
+                            </span>
+                            <span class="brand-name">Ultra Blox</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: ABOUT / VALUE PROP -->
+        <section class="about-section" id="about">
+            <div class="container about-grid">
+                <!-- Left Column -->
+                <div class="about-left-col reveal-on-scroll">
+                    <span class="label-accent-italic" id="about-tag">Behind the Designs</span>
+                    <h2 class="about-heading" id="about-heading">Shaping Experiences That Make Life Simpler</h2>
+                </div>
+                
+                <!-- Right Column -->
+                <div class="about-right-col reveal-on-scroll">
+                    <p class="about-body-text" id="about-body-p1">
+                        I am a multi-disciplinary Product Designer and Creative Director dedicated to reducing complexity down to its most meaningful essence. I believe that digital platforms and physical packaging should speak the same elegant language—one of intentional simplicity, modern aesthetics, and tactile luxury.
+                    </p>
+                    <p class="about-body-text" id="about-body-p2">
+                        With over a decade of agency collaboration, I partner with forward-looking founders to build brand systems that resonate deeply. Let’s bypass standard trends to engineer authentic identity.
+                    </p>
+                    
+                    <div class="about-action-block">
+                        <span class="about-cta-label" id="about-cta-label">Let's Build Something Meaningful Together</span>
+                        <button class="btn btn-primary" id="btn-cta-about">
+                            Get in touch
+                            <span class="btn-icon">
+                                <i data-lucide="plus"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: WORK / IMAGE GRID -->
+        <section class="work-section" id="projects">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header reveal-on-scroll">
+                    <span class="label-accent-italic" id="work-tag">Selected Works</span>
+                    <h2 class="section-title-large" id="work-heading">Branded Artifacts</h2>
+                </div>
+                
+                <!-- 3 Card Grid -->
+                <div class="work-grid reveal-on-scroll">
+                    
+                    <!-- Card 1: Jacket -->
+                    <article class="work-card">
+                        <div class="work-card-media">
+                            <img src="assets/work_jacket.png" alt="Black designer jacket on hanger" class="work-card-img" loading="lazy">
+                            <div class="work-card-overlay"></div>
+                        </div>
+                        <div class="work-card-details">
+                            <div>
+                                <span class="work-card-category">#01 / BRAND IDENTITY</span>
+                                <h3 class="work-card-title">Atelier Noire</h3>
+                            </div>
+                            <button class="work-card-btn" aria-label="View Atelier Noire Details">
+                                <i data-lucide="arrow-up-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Headphones -->
+                    <article class="work-card">
+                        <div class="work-card-media">
+                            <img src="assets/work_headphones.png" alt="Person wearing modern over-ear headphones" class="work-card-img" loading="lazy">
+                            <div class="work-card-overlay"></div>
+                        </div>
+                        <div class="work-card-details">
+                            <div>
+                                <span class="work-card-category">#02 / AUDIO LABS</span>
+                                <h3 class="work-card-title">Sonic Archetype</h3>
+                            </div>
+                            <button class="work-card-btn" aria-label="View Sonic Archetype Details">
+                                <i data-lucide="arrow-up-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Cosmetic Skincare -->
+                    <article class="work-card">
+                        <div class="work-card-media">
+                            <img src="assets/work_bottle.png" alt="Minimalist skincare product bottle" class="work-card-img" loading="lazy">
+                            <div class="work-card-overlay"></div>
+                        </div>
+                        <div class="work-card-details">
+                            <div>
+                                <span class="work-card-category">#03 / PACKAGING DESIGN</span>
+                                <h3 class="work-card-title">Kallos Cosmetics</h3>
+                            </div>
+                            <button class="work-card-btn" aria-label="View Kallos Cosmetics Details">
+                                <i data-lucide="arrow-up-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-wrapper">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <span class="logo font-syne" id="footer-logo">Folio<span class="text-accent">Blox</span></span>
+                <p class="footer-copy">&copy; 2026 FolioBlox Studio. All Rights Reserved. Crafted for dark luxury.</p>
+            </div>
+            
+            <div class="footer-right">
+                <div class="footer-info-item">
+                    <span class="footer-info-label">Active Studio Time</span>
+                    <!-- Dynamic Time Zone display via JS -->
+                    <span class="footer-info-value" id="studio-clock">08:27:00 AM UTC+5:30</span>
+                </div>
+                <div class="footer-info-item">
+                    <span class="footer-info-label">Current Status</span>
+                    <span class="footer-info-value text-accent flex-center gap-xs">
+                        <span class="pulse-dot"></span>
+                        Available for Projects
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE CONTACT DRAWER -->
+    <div class="contact-drawer" id="contact-drawer" aria-hidden="true" role="dialog" aria-labelledby="drawer-title">
+        <div class="contact-drawer-backdrop" id="contact-drawer-backdrop"></div>
+        <div class="contact-drawer-content">
+            <div class="drawer-header">
+                <h2 class="drawer-title font-syne" id="drawer-title">Get In Touch</h2>
+                <button class="btn-close" id="btn-close-drawer" aria-label="Close drawer">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <form class="drawer-form" id="contact-form" action="#" method="POST">
+                <p class="drawer-intro">
+                    Whether initiating a new venture or refining an established brand, let's create a partnership. Submit details below.
+                </p>
+                
+                <div class="form-group">
+                    <label for="form-name" class="form-label">Full Name</label>
+                    <input type="text" id="form-name" class="form-input" placeholder="e.g. John Doe" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="form-email" class="form-label">Email Address</label>
+                    <input type="email" id="form-email" class="form-input" placeholder="e.g. john@domain.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-service" class="form-label">Requested Expertise</label>
+                    <select id="form-service" class="form-input">
+                        <option value="strategy">Brand Strategy</option>
+                        <option value="identity">Brand Identity Design</option>
+                        <option value="packaging">Packaging Design</option>
+                        <option value="direction">Creative Direction / Product Design</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="form-message" class="form-label">Project Brief</label>
+                    <textarea id="form-message" class="form-input form-textarea" placeholder="Tell me about your timeline, vision, and scale..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full mt-2" id="btn-form-submit">
+                    Send Proposal
+                    <span class="btn-icon">
+                        <i data-lucide="arrow-right"></i>
+                    </span>
+                </button>
+            </form>
+            
+            <div class="drawer-footer">
+                <span class="drawer-footer-label">Connect elsewhere</span>
+                <div class="drawer-socials">
+                    <a href="#" class="drawer-social-link">Instagram</a>
+                    <a href="#" class="drawer-social-link">LinkedIn</a>
+                    <a href="#" class="drawer-social-link">Behance</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Application Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
